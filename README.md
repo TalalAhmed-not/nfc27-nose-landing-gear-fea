@@ -13,6 +13,19 @@
 
 ## Final Prototype Stage — Nose Landing Gear Assembly (`Concept A1 V2`)
 
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/01_Final_NLG_Cutaway_Render.png" alt="Final NLG Cutaway Render" /><br/>
+      <sub><b>Final Prototype Render</b> — Wooden fuselage ribs, Warren truss bay, A-frame yoke &amp; dual wheels.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/02_Final_NLG_Kinematics_CAD.png" alt="Final NLG Kinematics CAD" /><br/>
+      <sub><b>CAD Retraction Kinematics</b> — Trunnion axis, drag-brace geometry &amp; fuselage envelope.</sub>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <img src="assets/00_Final_Landing_Gear_Prototype.png" alt="Final Nose Landing Gear Prototype Assembly" width="85%" /><br/>
   <sub><b>Final Landing Gear Assembly (<code>Step05_idx262</code>)</b> — Retractable Nose Landing Gear integrating the sculpted A-frame yoke, Warren truss cassette, slide-in rails, and fuselage keel interface.</sub>
