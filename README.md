@@ -18,12 +18,40 @@
 | **Split Local-Tangent Curved-Door Hinges** | All 4 doors trimmed from `UAV_Skin_Shell_Center`; each rotates on 2 short local `Ø2.0 mm` straight pins aligned strictly to its own curved belly tangent. | Eliminates straight-rod-on-curved-skin binding; **`0.000 mm³`** door/truss interference across `0°–90°`. |
 | **Zero-Floating Hardware** | Physical double-shear clevises, press-fit **DU bushings (`6×8×8 mm`)**, **ISO 7379 `Ø4` shoulder bolts**, molded servo cradles, and ball-link pushrods. | Ready for FDM printing and accurate nonlinear contact FEA. |
 
-### Final Landing Gear CAD Assembly
+## Real CAD Build-Up, Filament Trade Study & ANSYS 2026 R1 Results (From Notion)
 
-<p align="center">
-  <img src="assets/00_Final_Landing_Gear_Prototype.png" alt="Final Nose Landing Gear CAD Assembly" width="75%" /><br/>
-  <sub><b>Nose Landing Gear Assembly (<code>Step05_idx262</code>)</b> — Fusion 360 CAD build-up.</sub>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/notion_nlg_03.png" alt="Fusion 360 CAD Build-Up Stages 3-6" /><br/>
+      <sub><b>Fusion 360 CAD Build-Up (Stages 3–6)</b> — Warren Truss cassette, A-frame yoke, oleo/scissor/servos &amp; 4-door UAV fitment.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/notion_nlg_06.png" alt="ANSYS A-Frame Yoke Deformation Contours" /><br/>
+      <sub><b>ANSYS 2026 R1 Yoke Deformation</b> — <code>Bambu PAHT-CF</code> (<code>0.425 mm</code>) vs. <code>Al 7075-T6</code> (<code>0.019 mm</code>).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/notion_nlg_04.png" alt="ANSYS Master FEA & TopOpt Dashboard" /><br/>
+      <sub><b>Master FEA &amp; TopOpt Dashboard</b> — Yoke Mass vs. SF, Peak Deformation, and Balsa vs. 3-Ply Birch Ply rib SF chart.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/notion_nlg_01.png" alt="Live BOM & 3D-Printing Filament Trade Study" /><br/>
+      <sub><b>Live BOM &amp; Filament Trade Study</b> — Exact Fusion 360 V2 mass (<code>650.2 g</code> hybrid winner vs. <code>750 g</code> budget).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/notion_nlg_02.png" alt="Filament TDS & Servo Identification Map" /><br/>
+      <sub><b>TDS Matrix &amp; Servo Identification Map</b> — COTS HV servo placement &amp; filament strength/HDT matrix.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/notion_nlg_05.png" alt="Automated Notion FEM Simulation Report" /><br/>
+      <sub><b>Automated Notion FEM Log</b> — Solver settings, BCs, mesh convergence &amp; <code>0.0000%</code> static equilibrium report.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
