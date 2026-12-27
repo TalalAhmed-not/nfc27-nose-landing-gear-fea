@@ -20,8 +20,8 @@
       <sub><b>Final Prototype Render</b> — Wooden fuselage ribs, Warren truss bay, A-frame yoke &amp; dual wheels.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/02_Final_NLG_Kinematics_CAD.png" alt="Final NLG Kinematics CAD" /><br/>
-      <sub><b>CAD Retraction Kinematics</b> — Trunnion axis, drag-brace geometry &amp; fuselage envelope.</sub>
+      <img src="assets/03_Physical_Prototype_GF30PP_Cassette.jpg" alt="Physical Prototype GF30-PP Cassette" /><br/>
+      <sub><b>Physical Prototype</b> — <code>GF30-PP</code> Warren truss cassette, 3D-printed A-frame yoke &amp; wooden fuselage ribs.</sub>
     </td>
   </tr>
 </table>
@@ -30,6 +30,63 @@
   <img src="assets/00_Final_Landing_Gear_Prototype.png" alt="Final Nose Landing Gear Prototype Assembly" width="85%" /><br/>
   <sub><b>Final Landing Gear Assembly (<code>Step05_idx262</code>)</b> — Retractable Nose Landing Gear integrating the sculpted A-frame yoke, Warren truss cassette, slide-in rails, and fuselage keel interface.</sub>
 </p>
+
+---
+
+## CAD Build-Up, Actuation & Retraction Kinematics
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/02_Final_NLG_Kinematics_CAD.png" alt="Final NLG Kinematics CAD" /><br/>
+      <sub><b>CAD Retraction Kinematics</b> — Trunnion axis, drag-brace geometry &amp; fuselage envelope.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/12_CAD_Retraction_Envelope_Sketch.png" alt="Retraction Envelope Sketch" /><br/>
+      <sub><b>Retraction Sweep Envelope</b> — Side-profile arc clearance relative to nose fuselage formers &amp; keel.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/04_CAD_Retracted_Side_Elevation.png" alt="Retracted Side Elevation" /><br/>
+      <sub><b>Retracted Side Elevation</b> — Fully stowed wheel &amp; yoke envelope inside the Warren truss cassette.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/05_CAD_Retracted_Underside_Closed.png" alt="Retracted Underside Closed Doors" /><br/>
+      <sub><b>Retracted Bay Doors Closed</b> — Aerodynamic belly contour integration.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/06_CAD_Retracted_Underside_Open.png" alt="Retracted Underside Open Doors" /><br/>
+      <sub><b>Retracted Bay Doors Open</b> — Dual-wheel clearance and door hinge kinematics.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/07_CAD_Retracted_Top_Actuation.png" alt="Top Actuation View" /><br/>
+      <sub><b>Top Actuation &amp; Steering Layout</b> — Retraction actuator, steering servo cradle &amp; drag brace.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/08_CAD_WarrenTruss_Side_Iso.png" alt="Warren Truss Cassette Side Isometric" /><br/>
+      <sub><b>Warren Truss Cassette Detail</b> — Slide-in rail engagement and triangulated load path.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/09_CAD_Deployed_Front_Yoke.png" alt="Deployed Front Yoke" /><br/>
+      <sub><b>Deployed A-Frame Yoke (Front)</b> — Twin-strut load split into the steering collar &amp; clevis.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/10_CAD_Deployed_Underside_Doors.png" alt="Deployed Underside Doors" /><br/>
+      <sub><b>Deployed Underside View</b> — Articulated gear doors and trunnion clearance.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/11_CAD_Deployed_Clevis_DragBrace.png" alt="Deployed Clevis and Drag Brace" /><br/>
+      <sub><b>Drag-Brace Clevis Junction</b> — Governing FEA hotspot at the aft clevis root into the collar.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
